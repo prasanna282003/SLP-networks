@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Gallery — SLP Interiors</title>
+  <meta name="description" content="Selected interior and civil projects by SLP Interiors, Bengaluru." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo"><strong>SLP</strong><span>Interiors</span></a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="gallery.html" aria-current="page">Projects</a></li>
+          <li><a class="nav__link" href="clients.html">Clients</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+          <li><a class="btn btn--gold nav__cta" href="contact.html">Start a Project</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80')"></div>
+    <div class="container page-hero__inner">
+      <span class="eyebrow">Portfolio</span>
+      <h1>Selected<br /><em class="serif-italic" style="color:var(--gold);">Projects.</em></h1>
+      <p class="lead">A look at the range of residential, commercial and corporate spaces we design and deliver.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="notice">
+        <strong>Note:</strong> The images on this page are sample photographs used as placeholders.
+        Actual project photographs and descriptions will be added once supplied by the company.
+      </p>
+
+      <div class="filters reveal">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="corporate">Corporate</button>
+      </div>
+
+      <div class="masonry">
+        <div class="masonry__item reveal" data-category="residential" data-lightbox="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80" data-caption="Contemporary living room — sample image">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Contemporary living room" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Residential</span><span class="masonry__title">Living Room Redesign</span></div>
+        </div>
+        <div class="masonry__item reveal reveal--delay-1" data-category="residential" data-lightbox="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=80" data-caption="Minimalist kitchen — sample image">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Minimalist kitchen" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Residential</span><span class="masonry__title">Modern Kitchen</span></div>
+        </div>
+        <div class="masonry__item reveal reveal--delay-2" data-category="corporate" data-lightbox="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" data-caption="Corporate office — sample image">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Corporate office space" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Corporate</span><span class="masonry__title">Office Fit-Out</span></div>
+        </div>
+        <div class="masonry__item reveal" data-category="residential" data-lightbox="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80" data-caption="Bedroom interior — sample image">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Elegant bedroom interior" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Residential</span><span class="masonry__title">Bedroom Suite</span></div>
+        </div>
+        <div class="masonry__item reveal reveal--delay-1" data-category="commercial" data-lightbox="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1600&q=80" data-caption="Commercial space — sample image">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Commercial interior" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Commercial</span><span class="masonry__title">Retail Fit-Out</span></div>
+        </div>
+        <div class="masonry__item reveal reveal--delay-2" data-category="residential" data-lightbox="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=80" data-caption="Dining area — sample image">
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Dining area interior" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Residential</span><span class="masonry__title">Dining Area</span></div>
+        </div>
+        <div class="masonry__item reveal" data-category="corporate" data-lightbox="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80" data-caption="Corporate workspace — sample image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Corporate workspace" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Corporate</span><span class="masonry__title">Workspace Interior</span></div>
+        </div>
+        <div class="masonry__item reveal reveal--delay-1" data-category="commercial" data-lightbox="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=80" data-caption="Commercial lounge — sample image">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Commercial lounge" loading="lazy" />
+          <div class="masonry__overlay"><span class="masonry__tag">Commercial</span><span class="masonry__title">Hospitality Lounge</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container reveal">
+      <h2>Have a Project<br />in Mind?</h2>
+      <a href="contact.html" class="btn btn--outline" style="border-color:var(--charcoal);">Start a Conversation <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo"><strong>SLP</strong><span>Interiors</span></a>
+          <p>Sunleo Power Networks — premium interior design, civil works and turnkey contracting, based in Bengaluru, India.</p>
+        </div>
+        <div>
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Projects</a></li>
+            <li><a href="clients.html">Clients</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Services</h5>
+          <ul>
+            <li><a href="services.html#civil">Civil &amp; Interior Works</a></li>
+            <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+            <li><a href="services.html#contracting">General Contracting</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:+919900525525">+91-9900525525</a></li>
+            <li><a href="mailto:paramesh@slpnetworks.com">paramesh@slpnetworks.com</a></li>
+            <li>#31, 32, 33, 2nd Cross, Air View Colony,<br />HAL, Bengaluru, Karnataka – 560017</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Sunleo Power Networks. All rights reserved.</span>
+        <span>Bengaluru · India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image viewer">
+    <button class="lightbox__close" aria-label="Close image viewer">×</button>
+    <img src="" alt="" />
+    <div class="lightbox__caption"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

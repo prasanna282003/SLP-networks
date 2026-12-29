@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — SLP Interiors</title>
+  <meta name="description" content="Contact Sunleo Power Networks (SLP Interiors) in Bengaluru — phone, email, address and enquiry form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo"><strong>SLP</strong><span>Interiors</span></a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="gallery.html">Projects</a></li>
+          <li><a class="nav__link" href="clients.html">Clients</a></li>
+          <li><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+          <li><a class="btn btn--gold nav__cta" href="contact.html">Start a Project</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=80')"></div>
+    <div class="container page-hero__inner">
+      <span class="eyebrow">Get in Touch</span>
+      <h1>Let's Talk<br /><em class="serif-italic" style="color:var(--gold);">About Your Space.</em></h1>
+      <p class="lead">Tell us about your project — we'll respond with the next steps, a time for a site visit, and an honest sense of what's possible.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="reveal">
+          <span class="eyebrow">Company Details</span>
+          <h2 style="margin-bottom:1.5rem;">Sunleo Power<br />Networks</h2>
+
+          <div class="contact-info__item">
+            <h4>Address</h4>
+            <p>#31, 32, 33, 2nd Cross, Air View Colony,<br />HAL, Bengaluru, Karnataka – 560017, India.</p>
+          </div>
+          <div class="contact-info__item">
+            <h4>Phone</h4>
+            <a href="tel:+919900525525">+91-9900525525</a>
+          </div>
+          <div class="contact-info__item">
+            <h4>Email</h4>
+            <a href="mailto:paramesh@slpnetworks.com">paramesh@slpnetworks.com</a>
+          </div>
+          <div class="contact-info__item">
+            <h4>Working Hours</h4>
+            <p>Monday – Saturday, 9:30 AM – 6:30 PM</p>
+          </div>
+
+          <!-- WhatsApp: only enabled if a verified number is configured.
+               The number below matches the company phone. Remove this block
+               if the number is not WhatsApp-enabled. -->
+          <a href="https://wa.me/919900525525" target="_blank" rel="noopener" class="btn btn--gold mt-2">WhatsApp Enquiry <span class="arrow">→</span></a>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal reveal--delay-1">
+          <span class="eyebrow">Project Enquiry</span>
+          <h2 style="margin-bottom:1.5rem;">Tell Us More</h2>
+
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your full name" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+91" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com" />
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option value="Civil & Interior Works">Civil &amp; Interior Works</option>
+                <option value="Turnkey Solutions">Turnkey Solutions</option>
+                <option value="General Contracting">General Contracting</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required placeholder="Tell us about your project, location and any timelines..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold">Send Enquiry <span class="arrow">→</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form__note">
+              This form is not yet connected to a backend or email service. Until it is,
+              please reach us directly at
+              <a href="mailto:paramesh@slpnetworks.com" style="color:var(--gold-dark);text-decoration:underline;">paramesh@slpnetworks.com</a>
+              or <a href="tel:+919900525525" style="color:var(--gold-dark);text-decoration:underline;">+91-9900525525</a>.
+            </p>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Map -->
+      <div class="map-wrap reveal mt-2">
+        <iframe
+          title="SLP Interiors location on Google Maps"
+          src="https://www.google.com/maps?q=Air%20View%20Colony%2C%20HAL%2C%20Bengaluru%2C%20Karnataka%20560017&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo"><strong>SLP</strong><span>Interiors</span></a>
+          <p>Sunleo Power Networks — premium interior design, civil works and turnkey contracting, based in Bengaluru, India.</p>
+        </div>
+        <div>
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Projects</a></li>
+            <li><a href="clients.html">Clients</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Services</h5>
+          <ul>
+            <li><a href="services.html#civil">Civil &amp; Interior Works</a></li>
+            <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+            <li><a href="services.html#contracting">General Contracting</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:+919900525525">+91-9900525525</a></li>
+            <li><a href="mailto:paramesh@slpnetworks.com">paramesh@slpnetworks.com</a></li>
+            <li>#31, 32, 33, 2nd Cross, Air View Colony,<br />HAL, Bengaluru, Karnataka – 560017</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Sunleo Power Networks. All rights reserved.</span>
+        <span>Bengaluru · India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
